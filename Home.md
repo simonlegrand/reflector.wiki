@@ -1,6 +1,6 @@
 Welcome to the reflector wiki!
 
-## Getting Started
+## Installation
 Clone reflector in the same directory as [MongeAmpere](https://github.com/mrgt/MongeAmpere) and [PyMongeAmpere](https://github.com/mrgt/PyMongeAmpere):
 
 ``` sh
