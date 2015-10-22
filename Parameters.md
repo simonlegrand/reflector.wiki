@@ -8,6 +8,6 @@ You use a parameter file to define source and target densities and the position 
 Reflector parameter file
 source	path/to/source/file	width	height  
 target	path/to/target/file	width	height  
-e_eta	e_etax	e_etay	e_etaz  
-e_xi	e_xix	e_xiy	e_xiz  
-n_plan	n_planx	n_plany	n_planz  
+e_eta   e_etax   e_etay   e_etaz  
+e_xi    e_xix    e_xiy    e_xiz  
+n_plan  n_planx  n_plany  n_planz  
