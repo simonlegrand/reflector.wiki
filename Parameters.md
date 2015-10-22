@@ -5,7 +5,7 @@ Several parameters have to be set before using the reflector application. You ha
 
 You use a parameter file to define source and target densities and the position of the target plane. It has to respect the following rules:
 
-Reflector parameter file
+Reflector parameter file  
 source	path/to/source/file	width	height  
 target	path/to/target/file	width	height  
 e_eta   e_etax   e_etay   e_etaz  
